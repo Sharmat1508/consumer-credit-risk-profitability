@@ -150,4 +150,4 @@ Dataset acquisition, library installation, data processing, model training, visu
 
 This independent portfolio project uses historical Taiwanese credit card data from 2005 and is not representative of current U.S. consumer credit behavior.
 
-Financial outcomes are modeled estimates based on illustrative assumptions, not realized savings or experimentally validated results. The analysis is intended for educational and strategic exploration, not actual lending decisions.
+Financial outcomes are modeled estimates based on illustrative assumptions, not realized savings or experimentally validated results. The analysis is intended for educational and strategic exploration, not actual lending decisions (Personal projet for analysis)
